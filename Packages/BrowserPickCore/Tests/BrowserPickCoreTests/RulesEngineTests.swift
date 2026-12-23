@@ -31,13 +31,13 @@ struct DomainMatchingTests {
 
     @Test("Wildcard matches subdomains and optionally the root")
     func wildcard() {
-        let withRoot = [Rule.domain(opensIn: chrome)]
+        let withRoot = [Rule.domain("*.example.com", opensIn: chrome)]
         #expect(match(withRoot, "https://app.example.com") != nil)
         #expect(match(withRoot, "https://a.b.example.com/x") != nil)
         #expect(match(withRoot, "https://example.com") != nil)
         #expect(match(withRoot, "https://evilexample.com") == nil)
 
-        let noRoot = [Rule(name: "x", conditions: [.domain(includeRoot: false)], action: .open(chrome))]
+        let noRoot = [Rule(name: "x", conditions: [.domain("*.example.com", includeRoot: false)], action: .open(chrome))]
         #expect(match(noRoot, "https://example.com") == nil)
         #expect(match(noRoot, "https://app.example.com") != nil)
         #expect(match([Rule.domain(".example.com", opensIn: chrome)], "https://x.example.com") != nil)

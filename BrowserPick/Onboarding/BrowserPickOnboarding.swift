@@ -78,14 +78,14 @@ private struct PickerPreview: View {
                     Image(nsImage: browser.icon)
                         .resizable()
                         .interpolation(.high)
-                        .frame(width: 30, height: 30)
+                        .frame(width: 24, height: 24)
                     Text(browser.tileName)
                         .font(.caption)
                         .foregroundStyle(index == 0 ? .primary : .secondary)
                         .lineLimit(1)
                 }
                 .frame(width: 66)
-                .padding(.vertical, 6)
+                .padding(.vertical, 4)
                 .background(RoundedRectangle(cornerRadius: 10, style: .continuous).fill(index == 0 ? Color.accentColor.opacity(0.14) : .clear))
                 .overlay(
                     RoundedRectangle(cornerRadius: 10, style: .continuous)
@@ -94,7 +94,7 @@ private struct PickerPreview: View {
                 .overlay(alignment: .topTrailing) { Keycap(text: "\(index + 1)").padding(4) }
             }
         }
-        .padding(6)
+        .padding(4)
         .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(.background.secondary))
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("The picker shows your browsers, each with a number key")

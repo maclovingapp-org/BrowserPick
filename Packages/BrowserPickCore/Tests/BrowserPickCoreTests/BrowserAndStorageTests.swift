@@ -167,7 +167,7 @@ struct ProfileTests {
 @Suite("Rules storage")
 struct StorageTests {
     let rules = [
-        Rule.domain(opensIn: BrowserTarget(bundleID: "com.google.Chrome", profile: "Profile 1", profileName: "Work")),
+        Rule.domain("*.example.com", opensIn: BrowserTarget(bundleID: "com.google.Chrome", profile: "Profile 1", profileName: "Work")),
         Rule(name: "t", conditions: [.time(.workHours), .sourceApp("com.tinyspeck.slackmacgap", name: "Slack")],
              action: .rewrite(RewriteSpec(find: "a", replace: "b")))
     ]

@@ -2,6 +2,11 @@
 
 All notable changes to BrowserPick.
 
+## 1.2.1 — 2026-12-23
+
+- The Browsers page in Settings shows your browsers again. It could open blank.
+- The welcome guide has a cleaner window, and nothing on its first page is cut off.
+
 ## 1.2.0 — 2026-11-16
 
 - A redesigned link picker: one clean glass panel with a close button and larger, easier-to-hit controls.

@@ -29,7 +29,8 @@ struct BrowsersPane: View {
                 Text(footer)
                     .font(.callout)
                     .foregroundStyle(.secondary)
-                    .fixedSize(horizontal: false, vertical: true)
+                    // No vertical fixedSize here: measured at the split view's narrowest width it asks for thousands of
+                    // points of height, which pushes the whole Settings content out of the window.
                     .padding(Tokens.Spacing.m)
             }
         }
