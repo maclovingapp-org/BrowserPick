@@ -1,0 +1,50 @@
+included:
+  - BrowserPick
+  - BrowserPickUITests
+  - Packages/BrowserPickCore/Sources
+  - Packages/BrowserPickCore/Tests
+excluded:
+  - Packages/BrowserPickCore/.build
+  - build
+  - DerivedData
+disabled_rules:
+  - todo
+  - trailing_comma
+  - opening_brace
+opt_in_rules:
+  - empty_count
+  - first_where
+  - contains_over_first_not_nil
+  - redundant_nil_coalescing
+  - sorted_first_last
+  - toggle_bool
+  - unused_optional_binding
+line_length:
+  warning: 160
+  error: 200
+  ignores_urls: true
+  ignores_comments: true
+  # User-facing copy is kept on one line so it reads naturally and localises cleanly.
+  excluded_lines_patterns:
+    - '"[^"]{90,}"'
+type_body_length:
+  warning: 400
+  error: 600
+file_length:
+  warning: 700
+  error: 1000
+function_body_length:
+  warning: 80
+  error: 120
+cyclomatic_complexity:
+  warning: 20
+  error: 30
+identifier_name:
+  min_length: 1
+  excluded: [id, x, y, i, a, b, n, l, r, t]
+type_name:
+  max_length: 50
+large_tuple:
+  warning: 4
+nesting:
+  type_level: 3

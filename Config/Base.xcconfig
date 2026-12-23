@@ -1,0 +1,45 @@
+// Shared build settings for every configuration.
+#include "Version.xcconfig"
+
+PRODUCT_NAME = BrowserPick
+PRODUCT_BUNDLE_IDENTIFIER = com.macloving.browserpick
+MACOSX_DEPLOYMENT_TARGET = 26.0
+SDKROOT = macosx
+
+// Apple silicon only.
+ARCHS = arm64
+VALID_ARCHS = arm64
+EXCLUDED_ARCHS = x86_64
+
+SWIFT_VERSION = 6.0
+SWIFT_STRICT_CONCURRENCY = complete
+SWIFT_APPROACHABLE_CONCURRENCY = YES
+SWIFT_UPCOMING_FEATURE_EXISTENTIAL_ANY = YES
+
+ENABLE_HARDENED_RUNTIME = YES
+ENABLE_APP_SANDBOX = YES
+ENABLE_USER_SCRIPT_SANDBOXING = YES
+DEAD_CODE_STRIPPING = YES
+ENABLE_MODULE_VERIFIER = NO
+LOCALIZATION_PREFERS_STRING_CATALOGS = YES
+SWIFT_EMIT_LOC_STRINGS = YES
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon
+ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES
+
+CLANG_ANALYZER_NONNULL = YES
+CLANG_ENABLE_OBJC_ARC = YES
+GCC_WARN_UNUSED_VARIABLE = YES
+
+// Signing: ad-hoc by default; Signing.xcconfig (git-ignored) overrides.
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+DEVELOPMENT_TEAM =
+OTHER_CODE_SIGN_FLAGS = --timestamp=none
+
+// Archives are the Macloving release build (Developer ID, set on the command line), so they never get
+// the ad-hoc entitlements, even from a fresh clone without Signing.xcconfig.
+BROWSERPICK_SIGNING_KIND = $(BROWSERPICK_SIGNING_KIND_$(ACTION):default=adhoc)
+BROWSERPICK_SIGNING_KIND_install = developer-id
+BROWSERPICK_ENTITLEMENTS = $(BROWSERPICK_ENTITLEMENTS_$(ACTION):default=Config/BrowserPick-AdHoc.entitlements)
+BROWSERPICK_ENTITLEMENTS_install = Config/BrowserPick.entitlements
+#include? "Signing.xcconfig"

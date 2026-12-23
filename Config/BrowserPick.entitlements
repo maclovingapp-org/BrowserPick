@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- App Sandbox: on. See docs/PERMISSIONS.md for why each entitlement exists. -->
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+
+	<!-- Open/Save panels: importing/exporting rules and choosing a browser's profile folder. -->
+	<key>com.apple.security.files.user-selected.read-write</key>
+	<true/>
+
+	<!-- Persist the user's profile-folder choice across launches (security-scoped bookmark). -->
+	<key>com.apple.security.files.bookmarks.app-scope</key>
+	<true/>
+
+	<!-- Sparkle 2 sandboxed updater: talk to Sparkle's bundled Installer XPC services.
+	     Network access happens inside Sparkle's Downloader XPC service, so the app itself
+	     has no network entitlement at all. -->
+	<key>com.apple.security.temporary-exception.mach-lookup.global-name</key>
+	<array>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER)-spks</string>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER)-spki</string>
+	</array>
+</dict>
+</plist>

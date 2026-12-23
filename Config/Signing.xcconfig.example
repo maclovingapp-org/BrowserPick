@@ -1,0 +1,15 @@
+// Copy to Config/Signing.xcconfig (git-ignored) and fill in.
+// scripts/detect-signing.sh writes this file automatically.
+//
+// Developer ID (distribution, notarizable):
+//   CODE_SIGN_IDENTITY = Developer ID Application
+//   DEVELOPMENT_TEAM =
+// Apple Development:
+//   CODE_SIGN_IDENTITY = Apple Development
+//   DEVELOPMENT_TEAM =
+// Ad-hoc (default):
+CODE_SIGN_IDENTITY = -
+DEVELOPMENT_TEAM =
+// Written by detect-signing.sh: adhoc | development | developer-id
+BROWSERPICK_SIGNING_KIND = adhoc
+BROWSERPICK_ENTITLEMENTS = Config/BrowserPick-AdHoc.entitlements

@@ -1,0 +1,1533 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    " — ⌥-click or right-click for more" : {
+
+    },
+    "%@" : {
+
+    },
+    "%@ (not installed)" : {
+
+    },
+    "%@ Window" : {
+
+    },
+    "%@ can't open private windows from other apps — opened normally." : {
+
+    },
+    "%@ isn't installed — matching links will show the chooser" : {
+
+    },
+    "%@ profile folder" : {
+
+    },
+    "%@ windows" : {
+
+    },
+    "%@ — %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ — %2$@"
+          }
+        }
+      }
+    },
+    "%@%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@%2$@"
+          }
+        }
+      }
+    },
+    "%@: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@"
+          }
+        }
+      }
+    },
+    "%lld links" : {
+
+    },
+    "%lld links will open" : {
+
+    },
+    "%lld profiles" : {
+
+    },
+    "* matches anything, ? matches one character. Matched against the whole URL." : {
+
+    },
+    "*.example.com" : {
+
+    },
+    "/docs" : {
+
+    },
+    "1 hour" : {
+
+    },
+    "30 minutes" : {
+
+    },
+    "8080" : {
+
+    },
+    "A condition is invalid" : {
+
+    },
+    "A name to recognise this rule by" : {
+
+    },
+    "About BrowserPick" : {
+
+    },
+    "Access you granted by choosing the folder in an Open dialog" : {
+
+    },
+    "Accessibility" : {
+
+    },
+    "Action" : {
+
+    },
+    "Active — BrowserPick is your default browser." : {
+
+    },
+    "Add" : {
+
+    },
+    "Add %lld rules from “%@”?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Add %1$lld rules from “%2$@”?"
+          }
+        }
+      }
+    },
+    "Add App" : {
+
+    },
+    "Add Condition" : {
+
+    },
+    "Add Rule" : {
+
+    },
+    "Add Rules" : {
+
+    },
+    "Add a rule" : {
+
+    },
+    "Add a starter set of rules; they stay off until you pick a browser" : {
+
+    },
+    "Add parameter" : {
+
+    },
+    "Added %lld rules" : {
+
+    },
+    "After %lld seconds" : {
+
+    },
+    "After rewriting, the following rules are checked against the new link." : {
+
+    },
+    "Allow Access" : {
+
+    },
+    "Allow access to %@ profiles" : {
+
+    },
+    "Also match the domain itself for *.wildcards" : {
+
+    },
+    "Also offers test versions before everyone else gets them" : {
+
+    },
+    "Always for %@" : {
+
+    },
+    "Always for links from %@" : {
+
+    },
+    "Always from %@" : {
+
+    },
+    "Always open %@ in…" : {
+
+    },
+    "Always private" : {
+
+    },
+    "Always show the chooser" : {
+
+    },
+    "Always show the chooser while holding" : {
+
+    },
+    "Always shows the chooser for these links, even in “Use rules” mode." : {
+
+    },
+    "Any browser's history" : {
+
+    },
+    "App" : {
+
+    },
+    "Ask" : {
+
+    },
+    "Ask every time" : {
+
+    },
+    "Ask every time ignores rules; Pause sends every link to the fallback browser." : {
+
+    },
+    "Ask every time, apply your rules, or pause and send everything to the fallback browser" : {
+
+    },
+    "Ask every time, use rules, or pause BrowserPick." : {
+
+    },
+    "Auto-open countdown" : {
+
+    },
+    "Auto-open paused while the pointer is over the panel" : {
+
+    },
+    "Automatic update check" : {
+
+    },
+    "Back to browsers (?)" : {
+
+    },
+    "Before BrowserPick: %@" : {
+
+    },
+    "Before: %@\nAfter: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Before: %1$@\nAfter: %2$@"
+          }
+        }
+      }
+    },
+    "Bluetooth" : {
+
+    },
+    "Browser" : {
+
+    },
+    "Browser's choice" : {
+
+    },
+    "BrowserPick" : {
+
+    },
+    "BrowserPick Settings" : {
+
+    },
+    "BrowserPick has no system-wide keyboard shortcut: that would require Input Monitoring or Accessibility access, which it never asks for. To get one, assign a key to the “Open Copied Link with Chooser” shortcut in the Shortcuts app." : {
+
+    },
+    "BrowserPick is not the default browser" : {
+
+    },
+    "BrowserPick is the default browser" : {
+
+    },
+    "BrowserPick normally lives only in the menu bar" : {
+
+    },
+    "BrowserPick triggers no macOS permission prompts. It has no network access of its own; the optional update check runs in Sparkle's separate helper." : {
+
+    },
+    "BrowserPick will restore your previous default browser, remove itself from Login Items and delete its rules, history and preferences. Finder then shows the app so you can move it to the Trash." : {
+
+    },
+    "BrowserPick — not the default browser" : {
+
+    },
+    "BrowserPick — paused" : {
+
+    },
+    "Browsers" : {
+
+    },
+    "Calendar" : {
+
+    },
+    "Camera" : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Case-insensitive regular expression, matched anywhere in the URL." : {
+
+    },
+    "Center of screen" : {
+
+    },
+    "Check" : {
+
+    },
+    "Check Now" : {
+
+    },
+    "Check for Updates…" : {
+
+    },
+    "Check for updates automatically" : {
+
+    },
+    "Choose %@'s settings folder so BrowserPick can list profile names. Off until you do." : {
+
+    },
+    "Choose a browser" : {
+
+    },
+    "Choose a rule to edit its conditions and action, or add a new one with +." : {
+
+    },
+    "Choose an app" : {
+
+    },
+    "Choose from Applications…" : {
+
+    },
+    "Choose the folder named “%@” inside Library › Application Support." : {
+
+    },
+    "Chooser" : {
+
+    },
+    "Choose…" : {
+
+    },
+    "Clean links before opening them" : {
+
+    },
+    "Cleaning happens entirely on your Mac by reading the link's text. BrowserPick never visits a link to find out where it goes." : {
+
+    },
+    "Clear History" : {
+
+    },
+    "Clear all history?" : {
+
+    },
+    "Clear…" : {
+
+    },
+    "Clipboard monitoring" : {
+
+    },
+    "Close" : {
+
+    },
+    "Close Window" : {
+
+    },
+    "Close options" : {
+
+    },
+    "Close options (esc)" : {
+
+    },
+    "Close without opening" : {
+
+    },
+    "Close without opening (esc)" : {
+
+    },
+    "Condition" : {
+
+    },
+    "Contacts" : {
+
+    },
+    "Copied clean link" : {
+
+    },
+    "Copied link" : {
+
+    },
+    "Copy" : {
+
+    },
+    "Copy Link" : {
+
+    },
+    "Copy Link Without Trackers" : {
+
+    },
+    "Copy link" : {
+
+    },
+    "Copy link (⌘C)" : {
+
+    },
+    "Copy link without trackers" : {
+
+    },
+    "Couldn't import rules" : {
+
+    },
+    "Couldn't open %@" : {
+
+    },
+    "Couldn't restore the previous browser" : {
+
+    },
+    "Counts down while the chooser is open; pauses while the pointer is over it" : {
+
+    },
+    "Create a rule for the last link's domain" : {
+
+    },
+    "Create automations with BrowserPick's actions" : {
+
+    },
+    "Creates a rule you can edit in Settings › Rules." : {
+
+    },
+    "Cut" : {
+
+    },
+    "Daily" : {
+
+    },
+    "Default browser" : {
+
+    },
+    "Default browser registration" : {
+
+    },
+    "Delete" : {
+
+    },
+    "Delete All Local Data…" : {
+
+    },
+    "Delete Everything" : {
+
+    },
+    "Delete Rule" : {
+
+    },
+    "Delete all BrowserPick data?" : {
+
+    },
+    "Delete every history entry" : {
+
+    },
+    "Delete the selected rule" : {
+
+    },
+    "Delete this rule?" : {
+
+    },
+    "Disable" : {
+
+    },
+    "Disabled" : {
+
+    },
+    "Disabled rules are skipped" : {
+
+    },
+    "Domain" : {
+
+    },
+    "Done. You can switch back any time in System Settings › Desktop & Dock." : {
+
+    },
+    "Drag to reorder — the order sets the 1–9 shortcuts in the chooser." : {
+
+    },
+    "Duplicate" : {
+
+    },
+    "Duplicate the selected rule" : {
+
+    },
+    "Edit" : {
+
+    },
+    "Enable" : {
+
+    },
+    "Enable %@" : {
+
+    },
+    "Enable or disable it in System Settings › Keyboard › Keyboard Shortcuts › Services." : {
+
+    },
+    "Enabled" : {
+
+    },
+    "End a name with * to match a prefix, like utm_*." : {
+
+    },
+    "Evaluated after your rules, top to bottom." : {
+
+    },
+    "Evaluates your rules live, without opening anything" : {
+
+    },
+    "Every browser is hidden. Show one in Settings › Browsers." : {
+
+    },
+    "Every condition must match" : {
+
+    },
+    "Export Rules…" : {
+
+    },
+    "Facebook (l.facebook.com)" : {
+
+    },
+    "Fallback browser" : {
+
+    },
+    "Fallback browser: Return and auto-open use it" : {
+
+    },
+    "File" : {
+
+    },
+    "Find (regex)" : {
+
+    },
+    "Forget the folder access you granted" : {
+
+    },
+    "For…" : {
+
+    },
+    "From" : {
+
+    },
+    "From %@" : {
+
+    },
+    "From apps" : {
+
+    },
+    "Full Disk Access" : {
+
+    },
+    "General" : {
+
+    },
+    "Get beta updates" : {
+
+    },
+    "Google (google.com/url?q=…)" : {
+
+    },
+    "Hand web links back to %@" : {
+
+    },
+    "Hands each link to the browser you pick, the same way Finder does. It can't see what you do there." : {
+
+    },
+    "Help" : {
+
+    },
+    "Hidden from the chooser" : {
+
+    },
+    "Hide BrowserPick" : {
+
+    },
+    "History" : {
+
+    },
+    "History is off" : {
+
+    },
+    "Hold this key while clicking a link to pick a browser even when a rule matches" : {
+
+    },
+    "HubSpot tracking links (when the target is in the link)" : {
+
+    },
+    "Ignores the link" : {
+
+    },
+    "Import Rules…" : {
+
+    },
+    "Import or Export" : {
+
+    },
+    "Import or export rules as a .browserpickrules file" : {
+
+    },
+    "Imported %lld rules" : {
+
+    },
+    "In the chooser" : {
+
+    },
+    "In the menu bar popover and BrowserPick's File menu" : {
+
+    },
+    "Input Monitoring" : {
+
+    },
+    "Install a browser in Applications and it will appear here automatically." : {
+
+    },
+    "It may be damaged or from a newer version of BrowserPick." : {
+
+    },
+    "It may have been uninstalled. Choose a browser in System Settings › Desktop & Dock › Default web browser." : {
+
+    },
+    "Just this once" : {
+
+    },
+    "Keep a history of opened links" : {
+
+    },
+    "Keep for" : {
+
+    },
+    "Keep history" : {
+
+    },
+    "Keep history for" : {
+
+    },
+    "Keeps BrowserPick ready before you click your first link" : {
+
+    },
+    "Keyboard shortcuts (?)" : {
+
+    },
+    "Label" : {
+
+    },
+    "Label for %@" : {
+
+    },
+    "Last checked %@" : {
+
+    },
+    "Launch at login" : {
+
+    },
+    "Let BrowserPick read %@'s profile names" : {
+
+    },
+    "Link" : {
+
+    },
+    "Link Cleaning" : {
+
+    },
+    "Link ignored by rule “%@”" : {
+
+    },
+    "Links from %@ will open in %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Links from %1$@ will open in %2$@"
+          }
+        }
+      }
+    },
+    "Links opened from this app match" : {
+
+    },
+    "Links to %@ will open in %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Links to %1$@ will open in %2$@"
+          }
+        }
+      }
+    },
+    "Links you open from now on will appear here." : {
+
+    },
+    "Links you open will appear here." : {
+
+    },
+    "Local Network" : {
+
+    },
+    "Location" : {
+
+    },
+    "Login items can also be managed in System Settings › General › Login Items." : {
+
+    },
+    "Make %@ the fallback browser" : {
+
+    },
+    "Make BrowserPick the Default" : {
+
+    },
+    "Make BrowserPick the default web browser. macOS will ask you to confirm." : {
+
+    },
+    "Make Default" : {
+
+    },
+    "Make fallback browser" : {
+
+    },
+    "Matches **%@** → %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Matches **%1$@** → %2$@"
+          }
+        }
+      }
+    },
+    "Matching links are silently dropped — useful for tracking or telemetry links." : {
+
+    },
+    "Menu bar" : {
+
+    },
+    "Microphone" : {
+
+    },
+    "Minimize" : {
+
+    },
+    "Mode" : {
+
+    },
+    "Monthly" : {
+
+    },
+    "More options" : {
+
+    },
+    "Move selection" : {
+
+    },
+    "Name" : {
+
+    },
+    "Near the pointer" : {
+
+    },
+    "Network, except the optional update check" : {
+
+    },
+    "Never matches: “%@” above it always wins" : {
+
+    },
+    "Never uses %@" : {
+
+    },
+    "Never uses: " : {
+
+    },
+    "New rule" : {
+
+    },
+    "No browsers found" : {
+
+    },
+    "No browsers to show" : {
+
+    },
+    "No conditions — matches every link." : {
+
+    },
+    "No link found" : {
+
+    },
+    "No links yet" : {
+
+    },
+    "No per-app defaults" : {
+
+    },
+    "No private windows" : {
+
+    },
+    "No rule matches → %@" : {
+
+    },
+    "No rules yet" : {
+
+    },
+    "None" : {
+
+    },
+    "Not active." : {
+
+    },
+    "Not granted" : {
+
+    },
+    "Not the default browser" : {
+
+    },
+    "OK" : {
+
+    },
+    "Off" : {
+
+    },
+    "Off by default. Sends only BrowserPick's version and your macOS version." : {
+
+    },
+    "Off by default. Stored only on this Mac." : {
+
+    },
+    "Off by default. Up to 200 links, never uploaded anywhere." : {
+
+    },
+    "Off." : {
+
+    },
+    "Off: BrowserPick stays out of “Open With” for .html files on disk" : {
+
+    },
+    "On" : {
+
+    },
+    "On — listed in System Settings › General › Login Items." : {
+
+    },
+    "Open" : {
+
+    },
+    "Open ${url} in ${browser}" : {
+
+    },
+    "Open ${url} with BrowserPick" : {
+
+    },
+    "Open %@ again with the chooser" : {
+
+    },
+    "Open Copied Link" : {
+
+    },
+    "Open Copied Link with Chooser" : {
+
+    },
+    "Open Copied Link…" : {
+
+    },
+    "Open Login Items" : {
+
+    },
+    "Open Privacy & Security" : {
+
+    },
+    "Open Shortcuts" : {
+
+    },
+    "Open URL" : {
+
+    },
+    "Open URL in Browser" : {
+
+    },
+    "Open URL with BrowserPick" : {
+
+    },
+    "Open in %@" : {
+
+    },
+    "Open in %@ Window" : {
+
+    },
+    "Open in Profile" : {
+
+    },
+    "Open in a %@ window" : {
+
+    },
+    "Open in a new %@ window (⇧⏎)" : {
+
+    },
+    "Open in a private window, when supported" : {
+
+    },
+    "Open in that browser" : {
+
+    },
+    "Open in the fallback browser automatically" : {
+
+    },
+    "Open in the selected browser (starts on the fallback)" : {
+
+    },
+    "Open in the “%@” profile" : {
+
+    },
+    "Open local HTML files with BrowserPick" : {
+
+    },
+    "Open the original link instead (⌘Z)" : {
+
+    },
+    "Open with BrowserPick…" : {
+
+    },
+    "Open with Chooser" : {
+
+    },
+    "Opening apps" : {
+
+    },
+    "Opens a link in a specific browser, skipping the chooser." : {
+
+    },
+    "Opens in %@" : {
+
+    },
+    "Opens in the fallback browser after %lld s" : {
+
+    },
+    "Opens the link in %@. Keyboard shortcut %lld." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Opens the link in %1$@. Keyboard shortcut %2$lld."
+          }
+        }
+      }
+    },
+    "Optional features" : {
+
+    },
+    "Optional: " : {
+
+    },
+    "Outlook Safe Links" : {
+
+    },
+    "Parameters you added will be removed." : {
+
+    },
+    "Paste" : {
+
+    },
+    "Paste a link to see which rule handles it" : {
+
+    },
+    "Path" : {
+
+    },
+    "Pattern" : {
+
+    },
+    "Pause" : {
+
+    },
+    "Paused" : {
+
+    },
+    "Paused until %@" : {
+
+    },
+    "Paused — links go to %@" : {
+
+    },
+    "Paused, but no fallback browser is set." : {
+
+    },
+    "Photos" : {
+
+    },
+    "Pick a browser to activate this rule" : {
+
+    },
+    "Port" : {
+
+    },
+    "Position" : {
+
+    },
+    "Privacy" : {
+
+    },
+    "Privacy & Permissions" : {
+
+    },
+    "Private" : {
+
+    },
+    "Private window" : {
+
+    },
+    "Private window, profiles, copy and share" : {
+
+    },
+    "Private windows use each browser's own command-line flag, so no permission is needed. Safari has no such option: opening a Safari private window from another app requires Accessibility access, which BrowserPick never requests." : {
+
+    },
+    "Profile" : {
+
+    },
+    "Profiles" : {
+
+    },
+    "Profiles…" : {
+
+    },
+    "Quit BrowserPick" : {
+
+    },
+    "Recent" : {
+
+    },
+    "Redo" : {
+
+    },
+    "Remember this choice" : {
+
+    },
+    "Remember this choice (R)" : {
+
+    },
+    "Remove" : {
+
+    },
+    "Remove %@" : {
+
+    },
+    "Remove condition" : {
+
+    },
+    "Remove this app default" : {
+
+    },
+    "Remove this condition" : {
+
+    },
+    "Remove tracking parameters" : {
+
+    },
+    "Removes rules, history, preferences and folder access" : {
+
+    },
+    "Removes the parameters listed below" : {
+
+    },
+    "Rename how %@ appears in the chooser" : {
+
+    },
+    "Replace the list with BrowserPick's defaults" : {
+
+    },
+    "Replace with" : {
+
+    },
+    "Restore Defaults" : {
+
+    },
+    "Restore Defaults…" : {
+
+    },
+    "Restore Previous Default" : {
+
+    },
+    "Restore the default parameter list?" : {
+
+    },
+    "Restores your default browser, removes the login item and local data, then shows the app in Finder" : {
+
+    },
+    "Result" : {
+
+    },
+    "Resume automatically after a while" : {
+
+    },
+    "Revoke" : {
+
+    },
+    "Rewrites the link" : {
+
+    },
+    "Rewritten to %@" : {
+
+    },
+    "Route every link from an app to one browser" : {
+
+    },
+    "Routes a link through your BrowserPick rules, or shows the chooser." : {
+
+    },
+    "Routing" : {
+
+    },
+    "Rule" : {
+
+    },
+    "Rule “%@” uses %@, which isn't installed." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Rule “%1$@” uses %2$@, which isn't installed."
+          }
+        }
+      }
+    },
+    "Rules" : {
+
+    },
+    "Rules send links to the right browser without asking. Start with a template or press +." : {
+
+    },
+    "Running" : {
+
+    },
+    "Running apps" : {
+
+    },
+    "Safari can only open private windows from other apps through Accessibility access, which BrowserPick never requests." : {
+
+    },
+    "Scheme" : {
+
+    },
+    "Screen Recording" : {
+
+    },
+    "Search history" : {
+
+    },
+    "Seconds before the link opens in the fallback browser" : {
+
+    },
+    "Select All" : {
+
+    },
+    "Select a rule" : {
+
+    },
+    "Send every link from an app — say, Xcode or Slack — to one browser." : {
+
+    },
+    "Sends your app version and macOS version to the update feed. Change it in Updates." : {
+
+    },
+    "Services" : {
+
+    },
+    "Services menu" : {
+
+    },
+    "Set BrowserPick Mode" : {
+
+    },
+    "Set BrowserPick to ${mode}" : {
+
+    },
+    "Set Mode" : {
+
+    },
+    "Settings…" : {
+
+    },
+    "Share" : {
+
+    },
+    "Share with the system share sheet" : {
+
+    },
+    "Share…" : {
+
+    },
+    "Shortcuts" : {
+
+    },
+    "Shortcuts app & Spotlight" : {
+
+    },
+    "Show" : {
+
+    },
+    "Show %@ Profiles…" : {
+
+    },
+    "Show %@ in the chooser" : {
+
+    },
+    "Show BrowserPick in the Dock" : {
+
+    },
+    "Show Welcome Guide" : {
+
+    },
+    "Show browsers" : {
+
+    },
+    "Show keyboard shortcuts" : {
+
+    },
+    "Show menu bar icon" : {
+
+    },
+    "Show or hide this list" : {
+
+    },
+    "Show profiles…" : {
+
+    },
+    "Shown in the chooser" : {
+
+    },
+    "Shows the BrowserPick chooser for the link on the clipboard. Reads the clipboard only when run." : {
+
+    },
+    "Shows the chooser" : {
+
+    },
+    "Signed locally (ad-hoc)" : {
+
+    },
+    "Signed with Developer ID" : {
+
+    },
+    "Signed with an Apple Development certificate" : {
+
+    },
+    "Slack (slack-redir.net)" : {
+
+    },
+    "Stop reading profiles" : {
+
+    },
+    "Stop removing %@" : {
+
+    },
+    "Stored only on this Mac, inside BrowserPick's sandbox" : {
+
+    },
+    "Strips tracking parameters and unwraps redirect links. Pure text processing — nothing is fetched." : {
+
+    },
+    "Suggested templates" : {
+
+    },
+    "Templates" : {
+
+    },
+    "Test a link" : {
+
+    },
+    "Text" : {
+
+    },
+    "That browser isn't installed." : {
+
+    },
+    "That folder doesn't contain %@ profiles" : {
+
+    },
+    "That rule no longer exists." : {
+
+    },
+    "The fallback browser (%@) isn't installed." : {
+
+    },
+    "The file isn't a BrowserPick rules file." : {
+
+    },
+    "The picker shows your browsers, each with a number key" : {
+
+    },
+    "The selection doesn't contain a web link." : {
+
+    },
+    "The update check is the only network request BrowserPick can make. It runs in Sparkle's sandboxed helper and is verified with an EdDSA signature." : {
+
+    },
+    "Then" : {
+
+    },
+    "These rules were exported by a newer version of BrowserPick." : {
+
+    },
+    "They're added after your existing rules. You can edit or remove them in Settings › Rules." : {
+
+    },
+    "This browser has no command-line option for private windows." : {
+
+    },
+    "This can't be undone." : {
+
+    },
+    "This rule can never match: “%@” above it matches every link it would. Drag it higher to fix." : {
+
+    },
+    "To get back here, open BrowserPick from the Applications folder, or hold %@ while clicking any link." : {
+
+    },
+    "To list your %@ profiles, BrowserPick reads one small settings file (“%@”) in this folder. It only reads profile names and colours. Click Allow Access." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "To list your %1$@ profiles, BrowserPick reads one small settings file (“%2$@”) in this folder. It only reads profile names and colours. Click Allow Access."
+          }
+        }
+      }
+    },
+    "Toggle ${rule}" : {
+
+    },
+    "Toggle BrowserPick Rule" : {
+
+    },
+    "Tracking parameters" : {
+
+    },
+    "Try it" : {
+
+    },
+    "Turn it on to see the last 200 links you opened, which browser they went to, and where they came from." : {
+
+    },
+    "Turns a rule on or off." : {
+
+    },
+    "URL" : {
+
+    },
+    "Undo" : {
+
+    },
+    "Undo link cleaning" : {
+
+    },
+    "Uninstall" : {
+
+    },
+    "Uninstall BrowserPick?" : {
+
+    },
+    "Uninstall BrowserPick…" : {
+
+    },
+    "Until I resume" : {
+
+    },
+    "Until tomorrow" : {
+
+    },
+    "Unwrap redirect links" : {
+
+    },
+    "Unwrapped %@" : {
+
+    },
+    "Updates" : {
+
+    },
+    "Use rules" : {
+
+    },
+    "Used by Return in the chooser, by Pause, and when no rule matches (if set to open)" : {
+
+    },
+    "Uses: " : {
+
+    },
+    "Version" : {
+
+    },
+    "View" : {
+
+    },
+    "Waiting for approval in Login Items." : {
+
+    },
+    "Weekly" : {
+
+    },
+    "Welcome to BrowserPick" : {
+
+    },
+    "What BrowserPick does with a link no rule matches" : {
+
+    },
+    "What BrowserPick never uses" : {
+
+    },
+    "What BrowserPick uses" : {
+
+    },
+    "What happens when this rule matches" : {
+
+    },
+    "What's new" : {
+
+    },
+    "When" : {
+
+    },
+    "When all of these match" : {
+
+    },
+    "When hidden, open BrowserPick from Applications to reach Settings" : {
+
+    },
+    "When no rule matches" : {
+
+    },
+    "Where I last left it" : {
+
+    },
+    "Where the chooser appears" : {
+
+    },
+    "Whether *.example.com also matches example.com itself" : {
+
+    },
+    "Window" : {
+
+    },
+    "Your rules, history, preferences and granted folder access will be removed. This can't be undone." : {
+
+    },
+    "always ask" : {
+
+    },
+    "didn't match %@" : {
+
+    },
+    "disabled" : {
+
+    },
+    "e.g. ref or campaign_*" : {
+
+    },
+    "github\\.com/.+/pull/\\d+" : {
+
+    },
+    "http" : {
+
+    },
+    "https" : {
+
+    },
+    "https://github.com/org/*" : {
+
+    },
+    "ignore" : {
+
+    },
+    "ignore the link" : {
+
+    },
+    "invalid — %@" : {
+
+    },
+    "macOS asks you to confirm. Click Use “BrowserPick”." : {
+
+    },
+    "macOS will ask you to confirm — click “Use BrowserPick”." : {
+
+    },
+    "macOS will show a confirmation. Click **Use “BrowserPick”**." : {
+
+    },
+    "matched" : {
+
+    },
+    "no browser chosen yet" : {
+
+    },
+    "ref=newsletter" : {
+
+    },
+    "removed %lld trackers" : {
+
+    },
+    "removed 1 tracker" : {
+
+    },
+    "rewrite" : {
+
+    },
+    "rewrite the link" : {
+
+    },
+    "rewrote to %@" : {
+
+    },
+    "show the chooser" : {
+
+    },
+    "to" : {
+
+    },
+    "·" : {
+
+    },
+    "“%@” isn't a BrowserPick rules file" : {
+
+    },
+    "“From apps” lists simple per-app defaults — source-app rules under the hood" : {
+
+    },
+    "“example.com” matches example.com and www.example.com. “*.example.com” also matches subdomains." : {
+
+    },
+    "•" : {
+
+    },
+    "• %@: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "• %1$@: %2$@"
+          }
+        }
+      }
+    },
+    "…and %lld more" : {
+
+    },
+    "⇧⌘V" : {
+
+    }
+  },
+  "version" : "1.0"
+}

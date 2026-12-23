@@ -1,0 +1,127 @@
+# XcodeGen project definition — the single source of truth for BrowserPick.xcodeproj.
+# Regenerate with: xcodegen generate
+name: BrowserPick
+options:
+  bundleIdPrefix: com.macloving
+  deploymentTarget:
+    macOS: "26.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+  groupSortPosition: top
+  defaultConfig: Release
+configs:
+  Debug: debug
+  Release: release
+configFiles:
+  Debug: Config/Debug.xcconfig
+  Release: Config/Release.xcconfig
+packages:
+  Sparkle:
+    url: https://github.com/sparkle-project/Sparkle
+    from: 2.10.0
+  BrowserPickCore:
+    path: Packages/BrowserPickCore
+  MaclovingKit:
+    url: https://github.com/maclovingapp-org/macloving-kit
+    from: 1.0.0
+targets:
+  BrowserPick:
+    type: application
+    platform: macOS
+    sources:
+      - path: BrowserPick
+        excludes:
+          - "**/*.md"
+          - "Resources/AppIcon.icon"
+          - "Resources/AppIcon.icon/**"
+          - "Resources/dmg-background.png"
+      - path: BrowserPick/Resources/AppIcon.icon
+        type: file
+        buildPhase: resources
+      - path: CHANGELOG.md
+        buildPhase: resources
+      - path: Shared
+    dependencies:
+      - package: Sparkle
+      - package: MaclovingKit
+        product: MaclovingKit
+      - package: MaclovingKit
+        product: MaclovingOnboarding
+      - package: BrowserPickCore
+      - target: BrowserPickLauncher
+        embed: true
+    settings:
+      base:
+        INFOPLIST_FILE: BrowserPick/App/Info.plist
+        CODE_SIGN_ENTITLEMENTS: $(BROWSERPICK_ENTITLEMENTS)
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        GENERATE_INFOPLIST_FILE: NO
+        ENABLE_PREVIEWS: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks"
+        COMBINE_HIDPI_IMAGES: YES
+        # The Sparkle re-signing phase writes inside the built app bundle.
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+    postBuildScripts:
+      - name: Sign Sparkle helpers
+        basedOnDependencyAnalysis: false
+        script: "\"${SRCROOT}/scripts/sign-sparkle-helpers.sh\""
+    configFiles:
+      Debug: Config/Debug.xcconfig
+      Release: Config/Release.xcconfig
+  BrowserPickLauncher:
+    type: xpc-service
+    platform: macOS
+    sources:
+      - path: BrowserPickLauncher
+        excludes:
+          - Info.plist
+      - path: Shared
+    dependencies:
+      - package: BrowserPickCore
+    settings:
+      base:
+        PRODUCT_NAME: BrowserPickLauncher
+        PRODUCT_BUNDLE_IDENTIFIER: com.macloving.browserpick.launcher
+        INFOPLIST_FILE: BrowserPickLauncher/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: Config/Launcher.entitlements
+        ENABLE_APP_SANDBOX: NO
+        SKIP_INSTALL: YES
+  BrowserPickUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    sources:
+      - path: BrowserPickUITests
+    dependencies:
+      - target: BrowserPick
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.macloving.browserpick.uitests
+        PRODUCT_NAME: BrowserPickUITests
+        ENABLE_HARDENED_RUNTIME: NO
+        TEST_TARGET_NAME: BrowserPick
+        ENABLE_APP_SANDBOX: NO
+schemes:
+  BrowserPick:
+    build:
+      targets:
+        BrowserPick: all
+        BrowserPickUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      gatherCoverageData: true
+      coverageTargets:
+        - BrowserPick
+        - package: BrowserPickCore/BrowserPickCore
+      targets:
+        - package: BrowserPickCore/BrowserPickCoreTests
+        - name: BrowserPickUITests
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release
