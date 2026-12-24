@@ -64,8 +64,6 @@ public enum LaunchPlanner {
 /// Validation used by the unsandboxed launcher helper: it only ever launches a known browser
 /// with that browser's own private/profile flags and web URLs — nothing else.
 public enum LaunchValidator {
-    static let profileCharacters = CharacterSet.alphanumerics.union(CharacterSet(charactersIn: " _-."))
-
     public static func isAllowed(arguments: [String], bundleID: String) -> Bool {
         guard let known = BrowserCatalog.lookup(bundleID), !arguments.isEmpty else { return false }
         var index = 0
@@ -94,8 +92,11 @@ public enum LaunchValidator {
         return sawURL
     }
 
+    /// Arguments go straight to the browser, never through a shell, so a name like "Sam's work & play" is
+    /// fine. It can't be a flag, a path or contain control characters.
     static func isSafeProfileName(_ name: String) -> Bool {
-        !name.isEmpty && name.count <= 64 && !name.hasPrefix("-") && name.unicodeScalars.allSatisfy(profileCharacters.contains)
+        !name.isEmpty && name.count <= 128 && !name.hasPrefix("-") && name != "." && name != ".."
+            && !name.unicodeScalars.contains { $0 == "/" || $0 == "\\" || $0.properties.generalCategory == .control }
     }
 
     static func isWebURL(_ string: String) -> Bool {

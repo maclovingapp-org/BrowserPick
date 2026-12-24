@@ -44,8 +44,14 @@ final class HistoryRepository {
         save()
     }
 
-    func purge() {
-        buffer.purge(settings.historyRetention)
+    /// Applies the retention period to the file too, not only to what's in memory.
+    private func purge() {
+        if buffer.purge(settings.historyRetention) { save() }
+    }
+
+    /// True when there is anything to clear, including a file left from before history was turned off.
+    var canClear: Bool {
+        !buffer.entries.isEmpty || FileManager.default.fileExists(atPath: store.url.path)
     }
 
     func clear() {

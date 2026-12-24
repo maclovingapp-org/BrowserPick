@@ -7,6 +7,8 @@ enum BrowserLauncher {
         let opened: Bool
         /// A private window was requested but could not be honoured; the link opened normally.
         let privateDegraded: Bool
+        /// The links opened in a private window.
+        var isPrivate = false
     }
 
     @discardableResult
@@ -31,7 +33,7 @@ enum BrowserLauncher {
                 // command line to the running instance, so this works whether or not it's open.
                 try await LauncherClient.shared.launch(appURL: browser.appURL, arguments: plan.arguments)
             }
-            return Outcome(opened: true, privateDegraded: plan.privateUnsupported)
+            return Outcome(opened: true, privateDegraded: plan.privateUnsupported, isPrivate: plan.isPrivate)
         } catch {
             Log.routing.error("Open failed: \(error.localizedDescription, privacy: .public)")
             // Last resort: a plain open without arguments so the link is never lost.

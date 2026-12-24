@@ -19,7 +19,8 @@ final class RulesRepository {
     }
 
     @ObservationIgnored private let store: JSONFileStore
-    @ObservationIgnored private let writer: RulesWriter
+    /// Created after loading: it refuses to write over a file that couldn't be read.
+    @ObservationIgnored private var writer: RulesWriter
     @ObservationIgnored private var loading = false
 
     static var defaultURL: URL {
@@ -31,6 +32,7 @@ final class RulesRepository {
         store = JSONFileStore(url: url)
         writer = RulesWriter(store: store)
         load()
+        if loadError != nil { writer = RulesWriter(store: store, isProtected: true) }
     }
 
     /// Synchronous by design: this small file is one of the two stores read at launch (§8).
@@ -61,7 +63,7 @@ final class RulesRepository {
     private func scheduleSave() {
         guard !loading, loadError == nil else { return }
         let document = RulesDocument(rules: rules)
-        Task { await writer.write(document) }
+        Task { await save(document) }
     }
 
     // MARK: - Mutations
@@ -118,24 +120,18 @@ final class RulesRepository {
 
     func deleteFile() throws {
         try store.delete()
+        // Whatever couldn't be read is gone now, so new rules can be saved again.
+        writer = RulesWriter(store: store)
+        loadError = nil
     }
 
     func flush() async {
-        await writer.write(RulesDocument(rules: rules))
-    }
-}
-
-/// Serialises writes so they never block the main thread and never interleave.
-actor RulesWriter {
-    let store: JSONFileStore
-
-    init(store: JSONFileStore) {
-        self.store = store
+        await save(RulesDocument(rules: rules))
     }
 
-    func write(_ document: RulesDocument) {
+    private func save(_ document: RulesDocument) async {
         do {
-            try store.write(try document.encoded())
+            try await writer.write(document)
         } catch {
             Log.rules.error("Failed to save rules: \(error.localizedDescription, privacy: .public)")
         }

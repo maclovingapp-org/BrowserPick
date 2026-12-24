@@ -130,20 +130,24 @@ final class LinkRouter {
         }
     }
 
-    /// One line per link: the app it came from and what happened. The host is logged as private; the URL never.
+    /// One line per link: the app it came from and what happened. The host and the rule name (usually a
+    /// domain) are logged as private; the URL never.
     private func logDecision(_ decision: RoutingDecision, source: SourceApp?) {
         let from = source?.bundleID ?? "unknown"
         let host = decision.url.host() ?? ""
         let outcome: String
+        var rule = "none"
         switch decision {
         case .open(_, let target, let ruleID):
-            outcome = "open in \(target.bundleID) (rule: \(ruleName(ruleID)))"
+            outcome = "open in \(target.bundleID)"
+            rule = ruleName(ruleID)
         case .showChooser(_, let reason):
             outcome = "chooser (\(reason))"
         case .block(_, let ruleID):
-            outcome = "ignored (rule: \(ruleName(ruleID)))"
+            outcome = "ignored"
+            rule = ruleName(ruleID)
         }
-        Log.routing.notice("Link from \(from, privacy: .public) [\(host, privacy: .private)] → \(outcome, privacy: .public)")
+        Log.routing.notice("Link from \(from, privacy: .public) [\(host, privacy: .private)] → \(outcome, privacy: .public) (rule: \(rule, privacy: .private))")
     }
 
     private func ruleName(_ id: UUID?) -> String {
@@ -185,7 +189,8 @@ final class LinkRouter {
             )
         }
         app.lastLink = links.last.map { LastLink(host: $0.host, ruleHost: $0.ruleHost, browserName: browser.displayName) }
-        guard app.settings.historyEnabled else { return }
+        // Links opened in a private window leave no trace here either.
+        guard app.settings.historyEnabled, !outcome.isPrivate else { return }
         let browserName = target.profileName.map { "\(browser.displayName) (\($0))" } ?? browser.displayName
         for link in links {
             app.history.record(HistoryEntry(
@@ -200,7 +205,7 @@ final class LinkRouter {
     private func prepare(_ urls: [URL], source: SourceApp?) -> [PendingLink] {
         var result: [PendingLink] = []
         for raw in urls {
-            guard let url = normalize(raw) else { continue }
+            guard let url = IncomingLink.normalize(raw) else { continue }
             var link = PendingLink(original: url, url: url, cleaning: nil, source: source)
             if app.settings.linkCleaningEnabled, url.scheme != "file" {
                 let cleaning = URLCleaner.clean(url, options: app.settings.cleaningOptions)
@@ -212,24 +217,6 @@ final class LinkRouter {
             result.append(link)
         }
         return result
-    }
-
-    /// Accepts http(s) links, local HTML files and .webloc files; rejects everything else.
-    private func normalize(_ url: URL) -> URL? {
-        switch url.scheme?.lowercased() {
-        case "http", "https":
-            return url
-        case "file":
-            if url.pathExtension.lowercased() == "webloc" {
-                guard let data = try? Data(contentsOf: url),
-                      let plist = try? PropertyListSerialization.propertyList(from: data, format: nil) as? [String: Any],
-                      let string = plist["URL"] as? String, let target = URL(string: string) else { return nil }
-                return normalize(target)
-            }
-            return ["html", "htm", "xhtml", "shtml"].contains(url.pathExtension.lowercased()) ? url : nil
-        default:
-            return nil
-        }
     }
 
     // MARK: - Pause

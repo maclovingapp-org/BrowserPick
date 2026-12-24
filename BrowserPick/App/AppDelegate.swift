@@ -61,6 +61,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         NSUpdateDynamicServices()
         app.browsers.startWatching()
         app.router.scheduleResume()
+        app.history.loadIfNeeded() // Drops entries older than the retention period.
         if !AppModel.isUITesting { DefaultBrowserService.registerWithLaunchServices() }
         LaunchTrace.mark("deferred setup done")
         if !pendingRulesFiles.isEmpty {

@@ -136,6 +136,7 @@ struct MatchInput {
 struct CompiledRule: Sendable {
     enum Matcher: Sendable {
         case domain(HostNormalizer.DomainPattern)
+        case glob(GlobMatcher)
         case regex(NSRegularExpression)
         case sourceApp(String)
         case scheme(String)
@@ -178,8 +179,7 @@ struct CompiledRule: Sendable {
             guard let pattern = HostNormalizer.DomainPattern(condition.value, includeRoot: condition.includeRoot ?? true) else { return .never }
             return .domain(pattern)
         case .urlGlob:
-            guard let regex = try? PatternCompiler.glob(condition.value) else { return .never }
-            return .regex(regex)
+            return .glob(GlobMatcher(condition.value))
         case .urlRegex:
             guard let regex = try? PatternCompiler.regex(condition.value) else { return .never }
             return .regex(regex)
@@ -212,6 +212,8 @@ struct CompiledRule: Sendable {
         case .domain(let pattern):
             guard let host = input.host else { return false }
             return pattern.matches(normalizedHost: host)
+        case .glob(let glob):
+            return glob.matches(input.absolute)
         case .regex(let regex):
             return regex.hasMatch(in: input.absolute)
         case .sourceApp(let bundleID):
@@ -244,12 +246,8 @@ struct CompiledRule: Sendable {
         var result = URLCleaner.clean(url, options: options).cleaned
         if let regex = rewriteRegex {
             let string = result.absoluteString
-            let replaced = regex.stringByReplacingMatches(
-                in: string,
-                range: NSRange(string.startIndex..., in: string),
-                withTemplate: spec.replace ?? ""
-            )
-            if let rewritten = URLCleaner.webURL(replaced) {
+            if let replaced = regex.replacingMatches(in: string, with: spec.replace ?? ""),
+               let rewritten = URLCleaner.webURL(replaced) {
                 result = rewritten
             }
         }

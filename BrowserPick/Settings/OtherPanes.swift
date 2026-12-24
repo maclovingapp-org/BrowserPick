@@ -184,7 +184,7 @@ struct HistoryPane: View {
                 .disabled(!settings.historyEnabled)
                 Spacer()
                 Button("Clear…") { confirmClear = true }
-                    .disabled(app.history.entries.isEmpty)
+                    .disabled(!app.history.canClear)
                     .help("Delete every history entry")
             }
             .padding(Tokens.Spacing.m)

@@ -75,10 +75,14 @@ public struct HistoryBuffer: Codable, Hashable, Sendable {
         if entries.count > capacity { entries.removeLast(entries.count - capacity) }
     }
 
-    public mutating func purge(_ retention: HistoryRetention, now: Date = Date()) {
-        guard let interval = retention.interval else { return }
+    /// Drops entries older than the retention period. Returns true when any were dropped.
+    @discardableResult
+    public mutating func purge(_ retention: HistoryRetention, now: Date = Date()) -> Bool {
+        guard let interval = retention.interval else { return false }
         let cutoff = now.addingTimeInterval(-interval)
+        let count = entries.count
         entries.removeAll { $0.date < cutoff }
+        return entries.count != count
     }
 
     public mutating func removeAll() {

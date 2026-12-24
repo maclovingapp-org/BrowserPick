@@ -2,6 +2,14 @@
 
 All notable changes to BrowserPick.
 
+## 1.2.2 — 2026-12-24
+
+- A very long link can no longer freeze BrowserPick when a rule uses several wildcards.
+- Your rules are never replaced with an empty list when the rules file can't be read.
+- Links you open in a private window are no longer kept in BrowserPick's history.
+- Firefox profiles with punctuation in their name open the right profile.
+- The Work domains template no longer includes a company address.
+
 ## 1.2.1 — 2026-12-23
 
 - The Browsers page in Settings shows your browsers again. It could open blank.

@@ -26,7 +26,7 @@ public struct RuleTemplate: Hashable, Identifiable, Sendable {
             id: "work",
             name: "Work domains",
             symbol: "briefcase",
-            summary: "Your company's sites plus common work tools.",
+            summary: "HubSpot, Asana, Jira, Notion and Linear.",
             domains: ["*.hubspot.com", "*.asana.com", "*.atlassian.net", "*.notion.so", "*.linear.app"]
         ),
         RuleTemplate(
